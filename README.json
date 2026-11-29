@@ -55,7 +55,7 @@
             "open_issues": 60,
             "owner": "BuilderIO",
             "repo": "figma-html",
-            "stars": 3721,
+            "stars": 3722,
             "topics": [
               "angular",
               "chrome-extension",
@@ -365,7 +365,7 @@
             "open_issues": 31,
             "owner": "yuanqing",
             "repo": "create-figma-plugin",
-            "stars": 1122,
+            "stars": 1121,
             "topics": [
               "create-figma-plugin",
               "figjam",
@@ -630,7 +630,7 @@
             "open_issues": 3,
             "owner": "ecklf",
             "repo": "tailwindcss-figma-kit",
-            "stars": 734,
+            "stars": 733,
             "topics": [
               "css",
               "design",
@@ -756,7 +756,7 @@
             "open_issues": 28,
             "owner": "RedMadRobot",
             "repo": "figma-export",
-            "stars": 824,
+            "stars": 823,
             "topics": [
               "android",
               "android-studio",
@@ -1087,7 +1087,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:44:59.849Z",
+    "last_updated": "2026-11-29T00:10:58.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "💡 A curated list of delightful Figma resources",
@@ -1099,7 +1099,7 @@
       "open_issues": 13,
       "owner": "react-figma",
       "repo": "awesome-figma",
-      "stars": 438,
+      "stars": 437,
       "topics": [
         "awesome",
         "awesome-list",
