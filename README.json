@@ -15,11 +15,11 @@
             "id": 273585960,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-08-05T23:23:49Z",
+            "last_commit": "2026-12-02T02:01:19Z",
             "open_issues": 54,
             "owner": "bernaferrari",
             "repo": "FigmaToCode",
-            "stars": 5286,
+            "stars": 5288,
             "topics": [
               "conversion",
               "figma",
@@ -122,7 +122,7 @@
             "open_issues": 15,
             "owner": "figma",
             "repo": "community-resources",
-            "stars": 867,
+            "stars": 868,
             "topics": [
               "agent-skills",
               "figma",
@@ -336,8 +336,8 @@
             "id": 201732237,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T05:37:50Z",
-            "open_issues": 52,
+            "last_commit": "2026-12-01T19:55:17Z",
+            "open_issues": 54,
             "owner": "react-figma",
             "repo": "react-figma",
             "stars": 2689,
@@ -1087,7 +1087,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:48:18.663Z",
+    "last_updated": "2026-12-02T15:23:19.787Z",
     "original_repository_info": {
       "archived": false,
       "description": "💡 A curated list of delightful Figma resources",
@@ -1099,7 +1099,7 @@
       "open_issues": 13,
       "owner": "react-figma",
       "repo": "awesome-figma",
-      "stars": 437,
+      "stars": 438,
       "topics": [
         "awesome",
         "awesome-list",
